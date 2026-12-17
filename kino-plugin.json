@@ -1,0 +1,24 @@
+{
+  "id": "kinoverse-store",
+  "name": "Kino Verse",
+  "version": "1.0.0",
+  "apiVersion": 15,
+  "entry": "plugin.js",
+  "icon": "icon.png",
+  "description": "La tienda de Kino Verse: una lista corta y revisada de plugins",
+  "author": "kinotvapp",
+  "hosts": [
+    "raw.githubusercontent.com",
+    "cdn.jsdelivr.net"
+  ],
+  "capabilities": [
+    "pluginStore"
+  ],
+  "pluginStore": {
+    "mode": "local"
+  },
+  "signature": {
+    "authorKey": "82b87b938e0a95b142467c815a8823cb54310a13a828c3c4c77b1eda43294ae6",
+    "value": "3482d35e00217fe4e12ffd392524c13056aeebfae77ad7846335c7acdf2df245f5f924f862fa2b99ccc8925483eac9d41e002c9445339e31bbc8bf222e154f09"
+  }
+}
