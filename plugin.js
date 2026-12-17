@@ -477,15 +477,15 @@ var list_default = {
     },
     {
       id: "lector-mobi",
-      repo: "xuper-plugin/kino-plugin-lector-mobi",
+      repo: "kinotvapp/kino-plugin-lector-mobi",
       name: "Lector de libros",
       description: "Biblioteca de noche para leer libros .mobi y .epub sin DRM dentro de Kino: sigue leyendo, tu estante y clásicos en español por género, con búsqueda en Project Gutenberg y archive.org, portadas, tamaño de letra, marcadores y notas",
       categories: [
         "utilities"
       ],
-      icon: "https://raw.githubusercontent.com/xuper-plugin/kino-plugin-lector-mobi/HEAD/icon.png",
+      icon: "https://raw.githubusercontent.com/kinotvapp/kino-plugin-lector-mobi/HEAD/icon.png",
       signed: true,
-      authorKey: "6693946bd5c56196960959c4b9665fad5094374bcb85ddb282f8bf762c835263",
+      authorKey: "82b87b938e0a95b142467c815a8823cb54310a13a828c3c4c77b1eda43294ae6",
       apiVersion: 35
     },
     {
@@ -650,7 +650,6 @@ var REPO = /^[A-Za-z0-9._-]{1,100}\/[A-Za-z0-9._-]{1,100}$/;
 var KEY_HEX = /^[0-9a-f]{64}$/;
 var strings = (v) => Array.isArray(v) ? v.filter((s) => typeof s === "string") : [];
 var text = (v) => typeof v === "string" && v.trim() ? v.trim() : void 0;
-var keyOf = (address) => String(address).toLowerCase();
 function entriesOfCatalog(catalog) {
   const plugins = catalog && catalog.schema === 1 && Array.isArray(catalog.plugins) ? catalog.plugins : [];
   const out = [];
@@ -705,7 +704,7 @@ function entriesOf(list, apiVersion) {
 var answer = (list, apiVersion, readAt) => ({
   full: true,
   entries: entriesOf(list, apiVersion),
-  state: { listReadAt: readAt, recommended: entriesOf(list, apiVersion).filter((e) => e.address).map((e) => keyOf(e.address)) }
+  state: { listReadAt: readAt }
 });
 async function readList(fetch) {
   for (const url of LIST_URLS) {

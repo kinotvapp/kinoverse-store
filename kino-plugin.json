@@ -1,7 +1,7 @@
 {
   "id": "kinoverse-store",
   "name": "Kino Verse",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "apiVersion": 15,
   "entry": "plugin.js",
   "icon": "icon.png",
@@ -19,6 +19,6 @@
   },
   "signature": {
     "authorKey": "82b87b938e0a95b142467c815a8823cb54310a13a828c3c4c77b1eda43294ae6",
-    "value": "7821b5ec7dc757e0617ce80d387799a18e563ea5902e75df81fad839e4a06e436531ac9152d38e8538d98473e8b97dffce065171bf6c11333b8479fc56a4f702"
+    "value": "7a6a6b04e2b835b9194f7e2d9a6651b88c4f3f7b1dc7b3e8f23f35e024e415f3d74eccae79dee0542b297e3157cdde02e2df9c7c622cf4951045a8fe78a93a0d"
   }
 }
